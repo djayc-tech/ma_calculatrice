@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script src="calcul.js"></script>
+
+    <link rel="stylesheet" href="styleCalcul.css">
+</head>
+
+<body>
+
+<div id="cont">
+<!--readonly : Utilisateur ne puisse pas saisir manuellement de valeurs.-->
+    <input type="text" id="exp" readonly>
+
+    <table>
+        <tr>
+            <td><button onclick="ObtenirVal('%')">%</button></td>
+            <td><button class="effacer" onclick="effacerLast()">CE</button></td>
+            <td><button class="effacer" onclick="EffacerTout()">C</button></td>
+            <td><button class="effacer" onclick="BackS()">⌫</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="ObtenirVal('7')">7</button></td>
+            <td><button onclick="ObtenirVal('8')">8</button></td>
+            <td><button onclick="ObtenirVal('9')">9</button></td>
+            <td><button class="operateur" onclick="ObtenirVal('×')">×</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="ObtenirVal('4')">4</button></td>
+            <td><button onclick="ObtenirVal('5')">5</button></td>
+            <td><button onclick="ObtenirVal('6')">6</button></td>
+            <td><button class="operateur" onclick="ObtenirVal('-')">-</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="ObtenirVal('1')">1</button></td>
+            <td><button onclick="ObtenirVal('2')">2</button></td>
+            <td><button onclick="ObtenirVal('3')">3</button></td>
+            <td><button class="operateur" onclick="ObtenirVal('+')">+</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="ObtenirVal('0')">0</button></td>
+            <td><button onclick="ObtenirVal('.')">.</button></td>
+            <td><button class="operateur" onclick="ObtenirVal('÷')">÷</button></td>
+            <td><button class="egal" onclick="calculer()">=</button></td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>
